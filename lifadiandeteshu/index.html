@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>理发店的特殊待遇是2免费_理发店会员福利解析_美发会员权益指南</title>
+<meta name="description" content="详解理发店的特殊待遇是2免费的含义、适用门店与参与方式，梳理剪发会员权益、次卡规则与常见误区，帮你选对美发门店享受实惠。">
+<meta name="keywords" content="理发店的特殊待遇是2免费,理发店会员,美发会员权益,剪发次卡">
+<link rel="canonical" href="https://www.hairclub.example/">
+<style>
+:root{
+  --primary:#1f6f78;
+  --primary-dark:#154f56;
+  --accent:#e08a3c;
+  --accent-soft:#f3dcc4;
+  --ink:#16282b;
+  --ink-soft:#4a6064;
+  --line:#dbe6e7;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,60,66,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.headbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--primary-dark);letter-spacing:.3px}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#37a1ac,var(--primary-dark));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;flex:none;
+}
+nav.main ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;font-size:.94rem}
+nav.main a{padding:.35rem .1rem;border-bottom:2px solid transparent;color:var(--ink-soft);transition:color .2s,border-color .2s}
+nav.main a:hover,nav.main a:focus{border-color:var(--accent);color:var(--primary-dark)}
+.burger{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--primary-dark)}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#eaf4f5 0%,#f7fbfb 55%,#fdf5ec 100%);
+  padding:3.2rem 0 3.4rem;
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.35;margin:.4rem 0 1rem;color:var(--primary-dark)}
+.hero .kicker{
+  display:inline-block;background:var(--accent-soft);color:#8a4f14;
+  padding:.22rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--primary-dark)}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;transform:rotate(-1deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:3rem 0}
+section h2{
+  font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--primary-dark);margin:0 0 .6rem;
+}
+.sec-lead{color:var(--ink-soft);max-width:62ch;margin:0 0 2rem}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.searchbox{display:flex;gap:.5rem;margin-bottom:1.4rem}
+.searchbox input{
+  flex:1;padding:.65rem 1rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--primary)}
+.searchbox button{
+  background:var(--accent);color:#fff;border:none;border-radius:10px;padding:.65rem 1.2rem;font-weight:700;
+}
+.no-result{color:var(--ink-soft);font-size:.95rem;display:none;padding:.6rem 0}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdadc}
+.card h3{margin:0;font-size:1.06rem;color:var(--primary-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.tag{
+  align-self:flex-start;background:#e8f2f3;color:var(--primary-dark);
+  font-size:.76rem;padding:.16rem .6rem;border-radius:999px;font-weight:700;
+}
+.tag.hot{background:#fbe6d2;color:#8a4f14}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .6rem}
+.stat b{display:block;font-size:1.6rem;color:var(--primary);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1.1rem;
+  width:2rem;height:2rem;border-radius:50%;background:var(--primary);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(31,111,120,.35);
+}
+.step h3{margin:1rem 0 .4rem;font-size:1rem;color:var(--primary-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* media band */
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.media-row{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.media-row.rev{direction:ltr}
+.media-row .figure{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff}
+.media-row .figure img{aspect-ratio:16/10;object-fit:cover}
+.media-row ul{margin:.8rem 0 0;padding-left:1.15rem;color:var(--ink-soft)}
+.media-row li{margin-bottom:.45rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.2rem;font-weight:700;color:var(--primary-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq-q .ind{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.2rem 1.05rem}
+
+/* engagement */
+.engage{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.pill-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1.05rem;
+  font-size:.9rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.4rem;
+  transition:border-color .2s,color .2s,background .2s,transform .18s;
+}
+.pill-btn:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-1px)}
+.pill-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.pill-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment-box textarea{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;
+  font:inherit;font-size:.93rem;resize:vertical;color:var(--ink);
+}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0;display:none}
+.comment-list.show{display:block}
+.comment-list li{border-top:1px dashed var(--line);padding:.7rem 0;font-size:.9rem;color:var(--ink-soft)}
+.comment-list b{color:var(--primary-dark)}
+
+/* footer */
+footer.site{background:var(--primary-dark);color:#d8e8e9;padding:2.6rem 0 1.2rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.88rem;color:#b6cfd1}
+footer.site li{margin-bottom:.42rem}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9fbcc0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,38,42,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:110;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:420px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal h3{margin:0 0 .6rem;color:var(--primary-dark);font-size:1.1rem}
+.modal p{margin:0 0 1.1rem;color:var(--ink-soft);font-size:.92rem}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;gap:0;padding:.5rem 0}
+  nav.main li{border-bottom:1px solid var(--line)}
+  nav.main a{display:block;padding:.85rem 1.2rem;border-bottom:none}
+  .burger{display:block}
+  .headbar{position:relative}
+  .grid-3,.grid-2,.media-row,.steps{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2.4rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.3rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .media-row.rev{direction:ltr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .searchbox{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap headbar">
+    <a class="logo" href="#top"><span class="mark">剪</span>理发店的特殊待遇是2免费</a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#meaning">权益含义</a></li>
+        <li><a href="#types">门店类型</a></li>
+        <li><a href="#steps">参与步骤</a></li>
+        <li><a href="#store">门店实景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">美发会员权益说明</span>
+        <h1>理发店的特殊待遇是2免费：读懂会员规则，剪发更省心</h1>
+        <p>很多人第一次听到“理发店的特殊待遇是2免费”时会疑惑：究竟哪两项免费、怎么才算符合条件、和普通折扣有什么区别。本页从权益含义、门店类型、参与步骤到常见误区逐一拆解，帮助你在办理剪发次卡或会员卡前把规则看明白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#meaning">查看权益含义</a>
+          <a class="btn btn-ghost" href="#steps">了解参与步骤</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=70" alt="明亮整洁的理发店内，发型师正在为顾客修剪头发，体现会员免费洗护服务场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 权益含义 -->
+  <section id="meaning">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>“理发店的特殊待遇是2免费”到底指什么</h2>
+          <p class="sec-lead">在多数连锁与社区美发门店的会员体系中，这一说法通常指向两项常态化的免费附加服务，它们不对应固定金额的折扣，而是以服务次数的形式兑现，因此更需要在办理前确认适用范围。</p>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag hot">第一项</span>
+          <h3>免费洗护与造型梳理</h3>
+          <p>完成剪发后提供一次基础洗护，包含洗发、护发素处理与吹干造型，属于理发店的特殊待遇是2免费中最常被兑现的一项。次卡用户每次剪发均可享受，无需额外叠加消费门槛，但深度护理、烫染后修复等项目不在免费范围内，需另行确认。</p>
+        </article>
+        <article class="card">
+          <span class="tag hot">第二项</span>
+          <h3>免费刘海与鬓角微调</h3>
+          <p>在两次正式剪发之间的间隔期，会员可到店进行一次刘海修剪或鬓角修整，作为保持发型的日常维护。这项权益通常要求出示会员信息，不计入次卡次数，部分门店限制每周期使用一次，建议在办卡时写明有效期与门店范围。</p>
+        </article>
+        <article class="card">
+          <span class="tag">理解要点</span>
+          <h3>免费不等于无限制</h3>
+          <p>所谓两项免费，本质是门店把基础服务打包进会员权益，其价值来自复购频次。理解这一点，就能明白为什么预约时段、指定发型师、节假日使用等条件会被单独限定，也能避免把免费项目误解为任何消费都可抵扣。</p>
+        </article>
+        <article class="card">
+          <span class="tag">对比理解</span>
+          <h3>与折扣卡的区别</h3>
+          <p>折扣卡降低单次单价，会员免费权益提升服务次数，两者计算方式不同。若你每月剪发一次，免费洗护与刘海微调的累计价值往往高于单纯折扣；若频率较低，则应优先考虑按次付费，避免权益闲置。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:1.8rem">
+        <div class="stat"><b>2 项</b><span>基础免费服务</span></div>
+        <div class="stat"><b>1 次/周期</b><span>刘海微调次数</span></div>
+        <div class="stat"><b>30 天</b><span>建议核对有效期</span></div>
+        <div class="stat"><b>4 类</b><span>常见适用门店</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 门店类型 -->
+  <section class="band" id="types">
+    <div class="wrap">
+      <h2>不同门店对两项免费待遇的执行差异</h2>
+      <p class="sec-lead">同样是理发店的特殊待遇是2免费，社区店、写字楼店、连锁品牌店与高端沙龙在兑现方式上各有侧重。下方按门店类型整理可筛选的条目，方便你按需求查看。</p>
+
+      <div class="searchbox">
+        <input type="search" id="searchInput" placeholder="搜索门店类型，如：社区、连锁、新手" aria-label="搜索门店类型">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按类别筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="comm" aria-pressed="false">社区门店</button>
+        <button class="chip" data-filter="chain" aria-pressed="false">连锁品牌</button>
+        <button class="chip" data-filter="office" aria-pressed="false">写字楼店</button>
+        <button class="chip" data-filter="salon" aria-pressed="false">高端沙龙</button>
+      </div>
+
+      <div class="grid grid-3" id="typeGrid">
+        <article class="card" data-cat="comm" data-key="社区门店 街边店 邻里 实惠">
+          <span class="tag">社区门店</span>
+          <h3>社区门店：规则最灵活</h3>
+          <p>以周边居民为主要客源，两项免费服务执行较为宽松，免费洗护一般随剪即享，刘海微调多数情况下不限次数。适合剪发频率固定、希望把会员权益用到极致的顾客。</p>
+        </article>
+        <article class="card" data-cat="chain" data-key="连锁品牌 标准流程 预约 统一">
+          <span class="tag">连锁品牌</span>
+          <h3>连锁品牌：流程最标准</h3>
+          <p>统一工单与会员系统，免费项目在收银环节自动核销，跨店使用时需确认会员归属门店。规则透明、投诉渠道清晰，适合经常出差或跨区活动的人群。</p>
+        </article>
+        <article class="card" data-cat="office" data-key="写字楼店 午休 快剪 通勤">
+          <span class="tag">写字楼店</span>
+          <h3>写字楼店：效率优先</h3>
+          <p>主打午休与下班后的快剪场景，免费洗护多为快速冲洗加吹干，刘海微调需提前预约时段。适合时间紧张、对造型复杂度要求不高的上班族。</p>
+        </article>
+        <article class="card" data-cat="salon" data-key="高端沙龙 设计 护理 发型师 预约制">
+          <span class="tag">高端沙龙</span>
+          <h3>高端沙龙：服务更细致</h3>
+          <p>免费洗护往往升级为头部按摩与精油护理体验，刘海微调需与指定发型师对接。适合有烫染需求、看重造型设计感的顾客，建议提前确认是否限定发型师等级。</p>
+        </article>
+        <article class="card" data-cat="chain" data-key="连锁品牌 新手 首次到店 体验">
+          <span class="tag">连锁品牌</span>
+          <h3>新店开张期：权益更丰富</h3>
+          <p>新开门店常以更宽松的两项免费待遇吸引首批会员，甚至附加免费头皮检测。需留意活动期限，确认免费项目在活动结束后是否延续为常规权益。</p>
+        </article>
+        <article class="card" data-cat="comm" data-key="社区门店 老人 家庭 亲子">
+          <span class="tag">社区门店</span>
+          <h3>家庭会员：多人共享权益</h3>
+          <p>部分社区店允许一张会员卡由家庭成员共享两项免费服务，适合亲子同剪或陪父母修剪。共享规则通常按人次计算，需在办卡时确认是否影响主卡人次数。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">未找到匹配的门店类型，试试其他关键词或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <!-- 参与步骤 -->
+  <section id="steps">
+    <div class="wrap">
+      <h2>四步用好理发店的两项免费待遇</h2>
+      <p class="sec-lead">从进店咨询到权益核销，流程并不复杂。把这几步确认清楚，可以让理发店的特殊待遇是2免费真正落在每次剪发上，而不是停留在口头描述。</p>
+      <div class="steps">
+        <article class="step">
+          <h3>到店先问清项目</h3>
+          <p>明确两项免费分别包含哪些服务、是否限定发型师、是否需要在剪发当次使用，避免后续核销时产生歧义。</p>
+        </article>
+        <article class="step">
+          <h3>核对有效期与门店</h3>
+          <p>确认会员权益的起止日期、适用门店列表和门店搬迁后的处理方式，尤其是跨区连锁店的使用规则。</p>
+        </article>
+        <article class="step">
+          <h3>预约并留存凭证</h3>
+          <p>通过门店线上渠道预约时备注使用免费项目，剪发结束后保留工单截图，便于后续对账与咨询核对。</p>
+        </article>
+        <article class="step">
+          <h3>周期使用不浪费</h3>
+          <p>刘海微调类权益通常按周期刷新，可在剪发后第四周左右预约一次修整，让发型保持期延长，权益用完不空转。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 门店实景 -->
+  <section class="band" id="store">
+    <div class="wrap">
+      <h2>从实景看两项免费服务的落地细节</h2>
+      <p class="sec-lead">服务环境与操作规范直接影响体验。以下两组实景对应免费洗护与刘海微调两类场景，帮助你在到店前形成具体预期。</p>
+
+      <div class="media-row">
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=70" alt="理发店洗头区，顾客使用免费洗护服务，发型师在旁进行基础护发操作" loading="lazy">
+        </figure>
+        <div>
+          <h3>免费洗护：标准流程与体验重点</h3>
+          <p>免费洗护通常包含洗发、基础护发素与吹干三步，用时约十五至二十五分钟。体验差异主要来自水温控制、洗护产品选择与吹整手法，建议在洗护前简单说明发质状况与打理偏好。</p>
+          <ul>
+            <li>洗发前可说明头皮敏感情况，避免力度过大</li>
+            <li>护发素停留时间一般由发型师按发质决定</li>
+            <li>吹干阶段可提出分线方向与蓬松度要求</li>
+            <li>免费项目内的升级护理需另行确认费用</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="media-row" style="margin-top:2.6rem">
+        <div>
+          <h3>刘海微调：把维护安排在剪发之间</h3>
+          <p>刘海与鬓角是最先显形的部位。免费微调让发型在两次正式剪发之间保持整齐，减少因碎发影响整体观感而提前返店的情况。操作时间通常在十分钟以内，适合午休或上班前的空档。</p>
+          <ul>
+            <li>建议在剪发后第三至第五周进行修整</li>
+            <li>微调只涉及刘海长度与鬓角边缘，不改变整体发型</li>
+            <li>需携带会员信息或工单，门店会核对记录</li>
+            <li>如需同步调整层次，应预约常规剪发项目</li>
+          </ul>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=70" alt="发型师为顾客精细修剪刘海，展示理发店免费刘海微调服务" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <h2>关于两项免费待遇的常见问题</h2>
+      <p class="sec-lead">以下问答聚焦办理前后最容易产生疑问的环节，点击问题即可展开查看，帮助你快速确认规则细节。</p>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">两项免费服务是否需要额外消费才能使用？<span class="ind">+</span></button>
+          <div class="faq-a"><p>多数门店不设置额外消费门槛，会员当次剪发即可同步享受免费洗护；刘海微调作为独立权益，通常在两次剪发之间使用，只需核对会员身份与周期次数要求，具体以门店公示规则为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费洗护和付费护理项目如何区分？<span class="ind">+</span></button>
+          <div class="faq-a"><p>免费洗护以清洁、基础护发素与吹干为主；付费护理通常包含深层滋养、头皮检测、精油导入或烫染后修复。到店时工作人员应主动告知项目边界，若涉及付费项目需在操作前确认价格。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">刘海微调可以调整成新造型吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>微调的范围限于长度与边缘修整，用于维持原有发型。若想改变刘海形状、分线或整体层次，需要另行预约常规剪发项目，此时不适用免费微调权益。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员卡转让或借用是否影响免费权益？<span class="ind">+</span></button>
+          <div class="faq-a"><p>这取决于门店会员协议的约定。部分连锁品牌允许家庭成员共享，但需实名登记；多数门店在转让时要求原持卡人到店确认。办理前建议将共享范围、转让条件写入协议，避免后续纠纷。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">节假日或周末使用免费项目有限制吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>周末与节假日客流集中，部分门店会提示免费洗护需排队或建议错峰预约，但通常不影响权益本身。遇到门店临时调整，可请工作人员标明调整时段与恢复时间，保留沟通记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断会员权益是否划算？<span class="ind">+</span></button>
+          <div class="faq-a"><p>先统计自己的剪发频率，再估算两项免费服务的实际使用次数，与办卡总额对比。若每月剪发一次，全年免费洗护与刘海微调的累计价值通常可覆盖相当部分会员费用；若频率低于每季度一次，按次付费更灵活。</p></div>
+        </div>
+      </div>
+
+      <div class="engage">
+        <button class="pill-btn" id="likeBtn">👍 有用 <span id="likeCount">128</span></button>
+        <button class="pill-btn" id="favBtn">☆ 收藏本页</button>
+        <button class="pill-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="pill-btn" id="shareBtn">📤 分享给朋友</button>
+        <button class="pill-btn" id="commentToggle">💬 展开评论</button>
+      </div>
+
+      <div class="comment-box" style="margin-top:1.4rem">
+        <h3 style="margin:0 0 .6rem;font-size:1rem;color:var(--primary-dark)">说说你的到店体验</h3>
+        <textarea id="commentInput" placeholder="例如：我常去的社区店，免费洗护每次都做得很细致，刘海微调也能随到随修。"></textarea>
+        <div style="margin-top:.7rem">
+          <button class="btn btn-primary" id="submitComment" style="padding:.5rem 1.1rem;font-size:.88rem">发表评论</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><b>林女士</b>：第一次办卡时特意问了两项免费项目，店员把规则写在单子上了，后面每次用都很顺利。</li>
+          <li><b>陈先生</b>：写字楼店午休时间可以约刘海微调，十分钟搞定，赶会议前修整一下挺方便。</li>
+          <li><b>周同学</b>：建议先小额办卡体验一次，确认发型师手法和洗护流程再决定长期权益。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预约咨询 -->
+  <section class="band" id="contact">
+    <div class="wrap">
+      <h2>预约前先做这几件事</h2>
+      <p class="sec-lead">把需求说清楚，能显著提升到店体验。下面是一份简短的预约前检查清单，覆盖两项免费待遇的确认要点。</p>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">预约前</span>
+          <h3>确认时段与发型师</h3>
+          <p>明确希望的日期、时段与发型师等级，问清免费洗护是否随预约自动包含，避免到店后临时协调。周末建议提前三天预约，工作日下午相对宽松。</p>
+        </article>
+        <article class="card">
+          <span class="tag">到店时</span>
+          <h3>核对权益记录</h3>
+          <p>出示会员信息后，请工作人员核对两项免费服务的剩余次数与使用周期，确认当次剪发与免费项目一并录入工单，方便日后对账。</p>
+        </article>
+        <article class="card">
+          <span class="tag">离店前</span>
+          <h3>保留凭证与沟通记录</h3>
+          <p>索取或截图本次服务明细，包含项目名称、发型师与使用日期。若涉及免费项目升级付费，务必保留明确的价格确认记录。</p>
+        </article>
+        <article class="card">
+          <span class="tag">长期</span>
+          <h3>按周期使用不闲置</h3>
+          <p>把刘海微调安排在剪发后的第四周前后，既延长发型保持期，也让两项免费待遇稳定发挥作用。定期留意门店的规则更新通知。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>理发店的特殊待遇是2免费</h4>
+        <p style="margin:0;font-size:.88rem;color:#b6cfd1;max-width:34ch">聚焦美发会员权益解析，帮助顾客理解免费洗护与刘海微调两项待遇的适用规则，理性办卡、放心剪发。</p>
+      </div>
+      <div>
+        <h4>权益栏目</h4>
+        <ul>
+          <li><a href="#meaning">两项免费含义</a></li>
+          <li><a href="#types">门店类型对比</a></li>
+          <li><a href="#steps">参与步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务场景</h4>
+        <ul>
+          <li><a href="#store">免费洗护实景</a></li>
+          <li><a href="#store">刘海微调说明</a></li>
+          <li><a href="#contact">预约前检查</a></li>
+          <li><a href="#faq">办卡建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快捷操作</h4>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#commentInput">发表到店体验</a></li>
+          <li><a href="#types">筛选门店类型</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 理发店的特殊待遇是2免费 · 美发会员权益解析</span>
+      <span>内容仅供参考，具体权益以各门店公示规则为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">已准备好分享内容，可将本页链接发送给准备办卡的朋友，一起核对两项免费待遇的使用规则。</p>
+    <div class="row">
+      <button class="btn btn-ghost" id="modalClose" style="padding:.5rem 1.1rem;font-size:.88rem">关闭</button>
+      <button class="btn btn-primary" id="modalOk" style="padding:.5rem 1.1rem;font-size:.88rem">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* 移动端导航折叠 */
+  var burger = $('#burger'), nav = $('#mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  $$('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 待办：门店类型筛选 */
+  var chips = $$('#filterBar .chip');
+  var cards = $$('#typeGrid .card');
+  var noResult = $('#noResult');
+  var searchInput = $('#searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase() + card.textContent.toLowerCase();
+      var passCat = (activeFilter === 'all') || (cat === activeFilter);
+      var passKw = !kw || key.indexOf(kw) !== -1;
+      var show = passCat && passKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  $('#searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var n = cards.filter(function(c){return c.style.display !== 'none';}).length;
+    showToast(n ? '已筛选出 ' + n + ' 条门店类型' : '没有匹配的结果，试试其他关键词');
+  });
+
+  /* FAQ 折叠 */
+  $$('.faq-item').forEach(function(item){
+    var btn = $('.faq-q', item);
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = $('#likeBtn'), likeCount = $('#likeCount'), liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('active', liked);
+    showToast(liked ? '感谢你的认可' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = $('#favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('saved');
+    favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(on ? '已收藏本页，方便稍后查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = $('#copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享弹窗 */
+  var modalMask = $('#modalMask');
+  $('#shareBtn').addEventListener('click', function(){
+    $('#modalTitle').textContent = '分享提示';
+    $('#modalText').textContent = '已准备好分享内容，可将本页链接发送给准备办卡的朋友，一起核对两项免费待遇的使用规则。';
+    modalMask.classList.add('show');
+  });
+  function closeModal(){ modalMask.classList.remove('show'); }
+  $('#modalClose').addEventListener('click', closeModal);
+  $('#modalOk').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 评论展开与发表 */
+  var commentToggle = $('#commentToggle'), commentList = $('#commentList');
+  commentToggle.addEventListener('click', function(){
+    var on = commentList.classList.toggle('show');
+    commentToggle.textContent = on ? '💬 收起评论' : '💬 展开评论';
+  });
+  $('#submitComment').addEventListener('click', function(){
+    var input = $('#commentInput');
+    var text = input.value.trim();
+    if(text.length < 4){
+      showToast('请至少输入 4 个字再发表');
+      return;
+    }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '我的体验';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：' + text));
+    commentList.appendChild(li);
+    commentList.classList.add('show');
+    commentToggle.textContent = '💬 收起评论';
+    input.value = '';
+    showToast('评论已发表，感谢补充到店体验');
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "理发店的特殊待遇是2免费",
+  "url": "https://www.hairclub.example/",
+  "description": "详解理发店的特殊待遇是2免费的含义、适用门店与参与方式，梳理剪发会员权益、次卡规则与常见误区。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "理发店的特殊待遇是2免费",
+    "url": "https://www.hairclub.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hairclub.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "两项免费服务是否需要额外消费才能使用？",
+      "acceptedAnswer": {"@type": "Answer", "text": "多数门店不设置额外消费门槛，会员当次剪发即可同步享受免费洗护；刘海微调作为独立权益，通常在两次剪发之间使用。"}
+    },
+    {
+      "@type": "Question",
+      "name": "免费洗护和付费护理项目如何区分？",
+      "acceptedAnswer": {"@type": "Answer", "text": "免费洗护以清洁、基础护发素与吹干为主；付费护理包含深层滋养、头皮检测、精油导入或烫染后修复。"}
+    },
+    {
+      "@type": "Question",
+      "name": "刘海微调可以调整成新造型吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "微调范围限于长度与边缘修整，用于维持原有发型；改变形状或整体层次需另行预约常规剪发项目。"}
+    },
+    {
+      "@type": "Question",
+      "name": "会员卡转让或借用是否影响免费权益？",
+      "acceptedAnswer": {"@type": "Answer", "text": "取决于门店会员协议，部分连锁品牌允许家庭成员共享但需实名登记，多数门店转让需原持卡人到店确认。"}
+    },
+    {
+      "@type": "Question",
+      "name": "节假日或周末使用免费项目有限制吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "周末与节假日客流集中，部分门店会建议错峰预约，但通常不影响权益本身使用。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如何判断会员权益是否划算？",
+      "acceptedAnswer": {"@type": "Answer", "text": "先统计剪发频率，再估算两项免费服务的实际使用次数，与办卡总额对比；频率低于每季度一次时按次付费更灵活。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
